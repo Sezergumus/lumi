@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
+  <defs>
+    <radialGradient id="aura" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#7C8CFF" stop-opacity="0.65" />
+      <stop offset="100%" stop-color="#7C8CFF" stop-opacity="0" />
+    </radialGradient>
+  </defs>
+  <rect x="4" y="10" width="56" height="44" rx="20" fill="#050507" stroke="#7C8CFF" stroke-opacity="0.35" stroke-width="2" />
+  <ellipse cx="32" cy="32" rx="22" ry="14" fill="url(#aura)" />
+  <rect x="21" y="24" width="7.5" height="16" rx="3.75" fill="#F7F7FA" />
+  <rect x="35.5" y="24" width="7.5" height="16" rx="3.75" fill="#F7F7FA" />
+</svg>
